@@ -17,4 +17,4 @@ npm install -g nodemon
  
 Express 4.x 默认将启动模块分离到了./bin/www中，直接使用 supervisor 无法正常监控应用，使得开发过程中的调试非常不方便。
 
-nodemon app 进行调试了
+nodemon app.js 进行调试了
